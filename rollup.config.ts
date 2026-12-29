@@ -32,6 +32,7 @@ const config = [
       del({ targets: 'dist' }),
       autoExternal(),
       typescript({
+        include: ['**/*.ts', '**/*.tsx'],
         check: false,
         tsconfigOverride: {
           compilerOptions: {
